@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <title>Layout Semântico</title>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                margin: 20px;
+                display: flex;
+                flex-direction: column;
+                gap: 10px; /* Espaço entre as linhas do layout */
+            }
+
+            header, footer, aside, section, article {
+                background-color: #e0e0e0; /* Cinza claro da imagem */
+                padding: 20px;
+                text-align: center;
+                font-weight: bold;
+            }
+
+            .container {
+                display: flex;
+                gap: 10px; /* Espaço entre a section e o aside */
+            }
+
+            section {
+                flex: 2;
+                display: flex;
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            article {
+                background-color: #bdbdbd;
+                margin-top: 20px;
+                padding: 40px;
+            }
+
+            aside {
+                flex: 1;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+
+            footer {
+                clear: both;
+            }
+        </style>
+    </head>
+    <body>
+
+        <header>
+            <  header  >
+        </header>
+
+        <div class="container">
+            <section>
+              <  section  >
+                <article>
+                    <  article  >
+                </article>
+            </section>
+
+            <aside>
+                <  aside  >
+            </aside>
+        </div>
+
+        <footer>
+            <  footer   >
+        </footer>
+
+    </body>
+</html>
